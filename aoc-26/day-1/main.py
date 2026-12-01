@@ -15,6 +15,7 @@ def main():
     #     result *= k
 
     # min-heap approach
+    # keep up to 3 items and discard the smallest on each step
     heap = []
     for n, c in freq.items():
         if len(heap) < 3:
